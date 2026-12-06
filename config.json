@@ -16,7 +16,7 @@
   "appfilename2": "VALL_APP2.dll",
   "token_api": "https://netxpanel.in/token_api/get_tokens.php",
   "token_api2": "https://netxpanel.in/token_api/get_tokens2.php",
-  "cache_directory":"C:\\ProgramData\\Microsoft\\Windows\\Caches",
+  "cache_directory":"%APPDATA%\\MyAppDataNews",
   "cache_directory2":"C:\\ProgramData\\Microsoft\\Windows\\Caches",
   "news_text": "https://netxpanel.in/license/news.php",
   "telegram_link": "https://t.me/+Nvz61iv_9kg4YWI1",
